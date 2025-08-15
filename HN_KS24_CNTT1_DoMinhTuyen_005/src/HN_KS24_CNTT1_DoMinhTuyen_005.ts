@@ -125,11 +125,11 @@ class LibraryManager {
         const price = prompt("Giá sách: ");
         const amount = prompt("Số lượng: ");
         let type = prompt("Thể loại(Tiểu thuyết, Khoa học, Lịch sử): ");
-        if (type = "Tiểu thuyết") {
+        if (type === "Tiểu thuyết") {
             b = new FictionBook(id, title, price, amount)
-        } else if (type = "Khoa học") {
+        } else if (type === "Khoa học") {
             b = new ScienceBook(id, title, price, amount)
-        } else if (type = "Lích sử") {
+        } else if (type === "Lịch sử") {
             b = new HistoryBook(id, title, price, amount)
         }
         if (b) {
@@ -179,7 +179,7 @@ class LibraryManager {
 const li = new LibraryManager();
 
 do {
-    let menu: = prompt(`
+    let menu = prompt(`
     1. Thêm người mượn
     2. Thêm sách
     3. Hiển thị toàn bộ người mượn
@@ -220,4 +220,5 @@ do {
             console.log("Không hợp lệ");
             break;
     }
-} while (menu !==10);
+} while (menu !=="10");
+
